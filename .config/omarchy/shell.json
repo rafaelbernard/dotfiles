@@ -1,5 +1,6 @@
 {
   "bar": {
+    "background": "none",
     "layout": {
       "center": [
         {
@@ -7,6 +8,44 @@
           "formatAlt": "d MMMM 'W'ww yyyy",
           "id": "omarchy.clock",
           "verticalFormat": "HH\n—\nmm"
+        }
+      ],
+      "centerBegin": [
+        {
+          "id": "omarchy.indicators"
+        }
+      ],
+      "centerEnd": [
+        {
+          "cities": [
+            {
+              "name": "Auckland",
+              "zone": "Pacific/Auckland"
+            },
+            {
+              "name": "Los Angeles",
+              "zone": "America/Los_Angeles"
+            },
+            {
+              "name": "New York",
+              "zone": "America/New_York"
+            },
+            {
+              "name": "London",
+              "zone": "Europe/London"
+            },
+            {
+              "name": "Tokyo",
+              "zone": "Asia/Tokyo"
+            }
+          ],
+          "id": "omarchy.elsewhen"
+        },
+        {
+          "id": "omarchy.weather"
+        },
+        {
+          "id": "omarchy.system-update"
         }
       ],
       "left": [
@@ -17,12 +56,12 @@
           "id": "rafael.workspaces"
         },
         {
-          "id": "worldclocks",
-          "type": "command",
           "exec": "~/.config/omarchy/bar/modules/worldclocks.sh",
-          "interval": 60,
           "fontSize": 9,
-          "horizontalMargin": 5
+          "horizontalMargin": 5,
+          "id": "worldclocks",
+          "interval": 60,
+          "type": "command"
         }
       ],
       "right": [
@@ -48,13 +87,13 @@
           "id": "omarchy.audio"
         },
         {
-          "id": "resources",
-          "type": "command",
           "exec": "~/.config/omarchy/bar/modules/resources.sh",
-          "interval": 10,
           "fontSize": 9,
           "horizontalMargin": 5,
-          "tooltip": "CPU / RAM / Swap usage"
+          "id": "resources",
+          "interval": 10,
+          "tooltip": "CPU / RAM / Swap usage",
+          "type": "command"
         },
         {
           "id": "omarchy.monitor"
@@ -63,48 +102,9 @@
           "id": "omarchy.power"
         }
       ],
-      "centerBegin": [
-        {
-          "id": "omarchy.indicators"
-        }
-      ],
-      "centerEnd": [
-        {
-          "id": "omarchy.elsewhen",
-          "cities": [
-            {
-              "name": "Auckland",
-              "zone": "Pacific/Auckland"
-            },
-            {
-              "name": "Los Angeles",
-              "zone": "America/Los_Angeles"
-            },
-            {
-              "name": "New York",
-              "zone": "America/New_York"
-            },
-            {
-              "name": "London",
-              "zone": "Europe/London"
-            },
-            {
-              "name": "Tokyo",
-              "zone": "Asia/Tokyo"
-            }
-          ]
-        },
-        {
-          "id": "omarchy.weather"
-        },
-        {
-          "id": "omarchy.system-update"
-        }
-      ],
       "tray": []
     },
-    "position": "top",
-    "transparent": false
+    "position": "top"
   },
   "idle": {
     "lock": 300,
