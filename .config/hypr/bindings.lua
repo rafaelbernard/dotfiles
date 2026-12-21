@@ -71,8 +71,6 @@ end
 o.bind("SUPER + ALT + RETURN", "Tmux", 'uwsm-app -- xdg-terminal-exec --dir="$(omarchy-cmd-terminal-cwd)" tmux new')
 o.bind("SUPER + RETURN", "Terminal", { omarchy = "terminal" })
 o.bind("SUPER + SHIFT + RETURN", "Tmux", { omarchy = "terminal-tmux" })
-o.bind("SUPER + SHIFT + F", "File manager", { omarchy = "nautilus" })
-o.bind("SUPER + ALT + SHIFT + F", "File manager (cwd)", { omarchy = "nautilus-cwd" })
 o.bind("SUPER + SHIFT + B", "Browser", "uwsm-app -- firefox --new-window")
 o.bind("SUPER + SHIFT + N", "Editor", { omarchy = "editor" })
 o.bind("SUPER + SHIFT + T", "Activity", { tui = "btop" })
@@ -83,8 +81,6 @@ o.bind("SUPER + SHIFT + G", "DataGrip", "uwsm-app -- datagrip")
 o.bind("SUPER + SHIFT + M", "Thunderbird", "uwsm-app -- thunderbird")
 o.bind("SUPER + SHIFT + H", "Postman", "uwsm-app -- postman")
 o.bind("SUPER + SHIFT + X", "Firefox Developer", "uwsm-app -- firefox-developer")
-o.bind("SUPER + ALT + G", "Google Messages", { webapp = "https://messages.google.com/web/conversations", focus = true })
-o.bind("SUPER + CTRL + K", "Keybindings", "omarchy-menu-keybindings")
 
 o.bind("SUPER + TAB", "Switch between active workspaces", hl.dsp.focus({ workspace = "previous" }))
 o.bind("SUPER + ALT + RIGHT", "Next active workspace", hl.dsp.focus({ workspace = "e+1" }))
@@ -111,6 +107,12 @@ o.bind("SUPER + L", "Focus on right window", hl.dsp.focus({ direction = "r" }))
 -- Dictation keys from before Alt + Space and Right Alt became the defaults.
 -- Remove these lines to give the keys back to applications.
 if o.dictation_installed and o.dictation_installed() then
-  o.rebind("SUPER + CTRL + X", "Toggle dictation", "omarchy-dictation toggle")
-  o.bind_hold("F9", "Start dictation (push-to-talk)", "omarchy-dictation start", "Stop dictation (push-to-talk)", "omarchy-dictation stop")
+	o.rebind("SUPER + CTRL + X", "Toggle dictation", "omarchy-dictation toggle")
+	o.bind_hold(
+		"F9",
+		"Start dictation (push-to-talk)",
+		"omarchy-dictation start",
+		"Stop dictation (push-to-talk)",
+		"omarchy-dictation stop"
+	)
 end
