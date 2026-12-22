@@ -82,6 +82,10 @@ o.bind("SUPER + SHIFT + M", "Thunderbird", "uwsm-app -- thunderbird")
 o.bind("SUPER + SHIFT + H", "Postman", "uwsm-app -- postman")
 o.bind("SUPER + SHIFT + X", "Firefox Developer", "uwsm-app -- firefox-developer")
 
+o.bind("CTRL + ALT + 1", "OBS scene: Camera", "/home/rafael/bin/obs-scene 1")
+o.bind("CTRL + ALT + 2", "OBS scene: Screen", "/home/rafael/bin/obs-scene 2")
+o.bind("CTRL + ALT + 3", "OBS scene: Screen + Cam", "/home/rafael/bin/obs-scene 3")
+
 o.bind("SUPER + TAB", "Switch between active workspaces", hl.dsp.focus({ workspace = "previous" }))
 o.bind("SUPER + ALT + RIGHT", "Next active workspace", hl.dsp.focus({ workspace = "e+1" }))
 o.bind("SUPER + ALT + L", "Next active workspace", hl.dsp.focus({ workspace = "e+1" }))
