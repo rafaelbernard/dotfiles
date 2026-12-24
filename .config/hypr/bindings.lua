@@ -48,15 +48,9 @@ local custom_binds = {
 	"SUPER + ALT + G",
 	"SUPER + CTRL + K",
 	"SUPER + SLASH",
-	-- "SUPER + H",
-	-- "SUPER + J",
-	-- "SUPER + K",
-	-- "SUPER + L",
 	"SUPER + TAB",
 	"SUPER + SHIFT + TAB",
 	"SUPER + CTRL + ALT + T",
-	-- "SUPER + RIGHT",
-	-- "SUPER + LEFT",
 	"SUPER + ALT + RIGHT",
 	"SUPER + ALT + LEFT",
 	"SUPER + ALT + L",
@@ -72,7 +66,8 @@ o.bind("SUPER + ALT + RETURN", "Tmux", 'uwsm-app -- xdg-terminal-exec --dir="$(o
 o.bind("SUPER + RETURN", "Terminal", { omarchy = "terminal" })
 o.bind("SUPER + SHIFT + RETURN", "Tmux", { omarchy = "terminal-tmux" })
 o.bind("SUPER + SHIFT + B", "Browser", "uwsm-app -- firefox --new-window")
-o.bind("SUPER + SHIFT + N", "Editor", { omarchy = "editor" })
+o.bind("SUPER + SHIFT + E", "Editor", { omarchy = "editor" })
+o.bind("SUPER + SHIFT + N", "Tolaria", { launch = "tolaria-bin" })
 o.bind("SUPER + SHIFT + T", "Activity", { tui = "btop" })
 o.bind("SUPER + SHIFT + D", "Docker", { tui = "lazydocker" })
 o.bind("SUPER + SHIFT + O", "Obsidian", { launch = "obsidian", focus = "^obsidian$" })
@@ -85,6 +80,8 @@ o.bind("SUPER + SHIFT + X", "Firefox Developer", "uwsm-app -- firefox-developer"
 o.bind("CTRL + ALT + 1", "OBS scene: Camera", "/home/rafael/bin/obs-scene 1")
 o.bind("CTRL + ALT + 2", "OBS scene: Screen", "/home/rafael/bin/obs-scene 2")
 o.bind("CTRL + ALT + 3", "OBS scene: Screen + Cam", "/home/rafael/bin/obs-scene 3")
+o.bind("CTRL + ALT + P", "OBS toggle record pause", "/home/rafael/bin/obs-pause")
+o.bind("CTRL + ALT + S", "OBS toggle record start/stop", "/home/rafael/bin/obs-record")
 
 o.bind("SUPER + TAB", "Switch between active workspaces", hl.dsp.focus({ workspace = "previous" }))
 o.bind("SUPER + ALT + RIGHT", "Next active workspace", hl.dsp.focus({ workspace = "e+1" }))
@@ -95,8 +92,6 @@ o.bind("SUPER + ALT + H", "Previous active workspace", hl.dsp.focus({ workspace 
 o.bind("SUPER + CTRL + ALT + T", "Toggle window group", hl.dsp.group.toggle())
 o.bind("SUPER + CTRL + ALT + RIGHT", "Next tab", hl.dsp.group.next())
 o.bind("SUPER + CTRL + ALT + LEFT", "Previous tab", hl.dsp.group.prev())
--- o.bind("SUPER + RIGHT", "Next tab", hl.dsp.group.next())
--- o.bind("SUPER + LEFT", "Previous tab", hl.dsp.group.prev())
 o.bind("SUPER + CTRL + ALT + LEFT", "Move window to the group on left", hl.dsp.window.move({ into_group = "l" }))
 o.bind("SUPER + CTRL + ALT + RIGHT", "Move window to the group on right", hl.dsp.window.move({ into_group = "r" }))
 
