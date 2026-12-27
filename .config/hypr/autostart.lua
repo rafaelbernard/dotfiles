@@ -16,10 +16,10 @@ if not os.rename(marker, marker) then
   f:close()
 
   -- o.exec_on_start("setxkbmap -layout us -variant intl")
+  -- Slack autostarts via ~/.config/autostart/slack.desktop instead.
   hl.timer(function()
     hl.exec_cmd(o.launch("hypridle"))
     hl.exec_cmd("rm -rf $HOME/temp/*")
-    hl.exec_cmd(o.launch("slack"))
   end, { timeout = 500, type = "oneshot" })
 
   hl.timer(function()
