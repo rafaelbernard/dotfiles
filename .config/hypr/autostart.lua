@@ -33,7 +33,7 @@ end), { timeout = 500, type = "oneshot" })
 
 hl.timer(once("terminal", function()
   hl.dispatch(hl.dsp.focus({ workspace = "2" }))
-  hl.exec_cmd(o.launch("alacritty -e tmux-notes"))
+  hl.exec_cmd(o.launch("alacritty --class tmux -e tmux-notes"))
 end), { timeout = 2000, type = "oneshot" })
 
 hl.timer(once("browser", function()

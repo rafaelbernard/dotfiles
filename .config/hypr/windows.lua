@@ -10,7 +10,7 @@ o.window("^(jetbrains-idea|jetbrains-datagrip|obsidian|slack|slack-desktop|Postm
 o.window("^(tolaria)$", { opacity = "1 1" })
 
 o.window("^(tmux)$", { workspace = "2" })
-o.window("^(slack)$", { workspace = "3" })
+o.window("^(slack)$", { workspace = "3 silent" })
 o.window("^(jetbrains-idea)$", { workspace = "4" })
 o.window("^(jetbrains-datagrip)$", { workspace = "5" })
 o.window("^(firefox-dev)$", { workspace = "9" })
