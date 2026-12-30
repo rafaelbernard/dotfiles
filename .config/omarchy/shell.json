@@ -68,7 +68,11 @@
         {
           "id": "omarchy.tray",
           "pinned": [
-            "Slack_status_icon_1"
+            "Slack_status_icon_1",
+            "pcloud_status_icon_1",
+            "voxtype",
+            "nm-applet",
+            "blueman"
           ]
         },
         {
