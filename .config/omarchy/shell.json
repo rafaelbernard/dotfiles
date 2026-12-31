@@ -17,6 +17,7 @@
       ],
       "centerEnd": [
         {
+          "id": "omarchy.elsewhen",
           "cities": [
             {
               "name": "Auckland",
@@ -37,9 +38,12 @@
             {
               "name": "Tokyo",
               "zone": "Asia/Tokyo"
+            },
+            {
+              "name": "Rio de Janeiro",
+              "zone": "America/Sao_Paulo"
             }
-          ],
-          "id": "omarchy.elsewhen"
+          ]
         },
         {
           "id": "omarchy.weather"
